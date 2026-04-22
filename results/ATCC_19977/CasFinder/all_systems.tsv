@@ -1,0 +1,4 @@
+# macsyfinder 2.1.6  (using MacSyLib 1.0.4 )
+# models : CasFinder-3.1.1
+# /home/sohaib/miniconda3/envs/txsscan/bin/macsyfinder --db-type unordered --sequence-db fasta/ATCC_19977.faa -o results/ATCC_19977/CasFinder --models CasFinder all -w 8
+# No Likely Systems found

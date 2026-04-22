@@ -1,0 +1,16 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+WP_074367076.1       -          Peptidase_S8         PF00082.28   7.3e-41  138.5   0.4   1.1e-40  137.9   0.4   1.2   1   0   0   1   1   1   1 S8 family peptidase [Mycobacteroides abscessus]
+WP_074366959.1       -          Peptidase_S8         PF00082.28   2.9e-36  123.5   0.2   4.2e-36  122.9   0.2   1.2   1   0   0   1   1   1   1 type VII secretion-associated serine protease mycosin [Mycobacteroides abscessus]
+WP_005075140.1       -          Peptidase_S8         PF00082.28   3.8e-32  109.9   7.0   6.1e-32  109.3   7.0   1.3   1   0   0   1   1   1   1 type VII secretion-associated serine protease mycosin [Mycobacteroides abscessus]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      esx_analysis/hmm_profiles/PF00082.hmm
+# Target file:     fasta/GD91.faa
+# Option settings: hmmsearch --tblout esx_analysis/hmmer_results/GD91_PF00082.tbl --noali --cut_ga esx_analysis/hmm_profiles/PF00082.hmm fasta/GD91.faa 
+# Current dir:     /mnt/samsung_ssd/Pangenomics/02_MABC_TXSscan
+# Date:            Wed Apr 22 08:34:14 2026
+# [ok]

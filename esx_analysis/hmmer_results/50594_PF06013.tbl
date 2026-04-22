@@ -1,0 +1,28 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+WP_016343061.1       -          WXG100               PF06013.19   3.8e-17   60.6   0.1     5e-17   60.2   0.1   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_016342913.1       -          WXG100               PF06013.19   5.5e-17   60.1   1.4   6.5e-17   59.8   1.4   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005062633.1       -          WXG100               PF06013.19   3.2e-14   51.2   6.7   3.6e-14   51.0   6.7   1.0   1   0   0   1   1   1   1 MULTISPECIES: WXG100 family type VII secretion target [Mycobacteroides]
+WP_016342018.1       -          WXG100               PF06013.19   3.1e-12   44.8   0.3   3.8e-12   44.6   0.3   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005070975.1       -          WXG100               PF06013.19   6.1e-12   43.9   3.7     8e-12   43.5   3.7   1.3   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005057114.1       -          WXG100               PF06013.19   6.1e-12   43.9   6.1     7e-12   43.7   6.1   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005071618.1       -          WXG100               PF06013.19   3.9e-11   41.3   1.1   5.1e-11   41.0   1.1   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_041927590.1       -          WXG100               PF06013.19   1.7e-10   39.3   0.5     2e-10   39.1   0.5   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_016342277.1       -          WXG100               PF06013.19   1.8e-10   39.2   0.5   2.4e-10   38.8   0.1   1.4   1   1   1   2   2   1   1 MULTISPECIES: WXG100 family type VII secretion target [Mycobacteroides]
+WP_041927631.1       -          WXG100               PF06013.19     7e-10   37.3   0.1     8e-10   37.1   0.1   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005071617.1       -          WXG100               PF06013.19   1.6e-09   36.1   2.4   1.9e-09   35.9   2.4   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_016341478.1       -          WXG100               PF06013.19   6.9e-09   34.1   0.7     8e-09   33.9   0.7   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_079276808.1       -          WXG100               PF06013.19   7.5e-09   34.0   0.0   8.3e-09   33.9   0.0   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_016891850.1       -          WXG100               PF06013.19   3.3e-08   31.9   1.0   3.8e-08   31.7   1.0   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_016343239.1       -          WXG100               PF06013.19     9e-08   30.5  10.8   8.7e-07   27.4   0.1   4.3   4   0   0   4   4   1   1 alpha/beta hydrolase [Mycobacteroides abscessus]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      esx_analysis/hmm_profiles/PF06013.hmm
+# Target file:     fasta/50594.faa
+# Option settings: hmmsearch --tblout esx_analysis/hmmer_results/50594_PF06013.tbl --noali --cut_ga esx_analysis/hmm_profiles/PF06013.hmm fasta/50594.faa 
+# Current dir:     /mnt/samsung_ssd/Pangenomics/02_MABC_TXSscan
+# Date:            Wed Apr 22 08:34:14 2026
+# [ok]

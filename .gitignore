@@ -1,0 +1,33 @@
+# ── Downloaded protein FASTAs (re-created by txsscan_analysis.sh / esx_analysis.sh) ──
+fasta/*.faa
+esx_analysis/H37Rv.faa
+
+# ── NCBI datasets download artefacts ──
+fasta/ncbi_dataset/
+esx_analysis/ncbi_dataset/
+fasta/mabc_proteins.zip
+fasta/README.md
+fasta/md5sum.txt
+esx_analysis/md5sum.txt
+
+# ── MacSyFinder sequence index files (auto-generated at runtime) ──
+fasta/*.faa.idx
+
+# ── MacSyFinder HMMER intermediate search files ──
+results/**/hmmer_results/
+
+# ── MacSyFinder run logs and config (artefacts, not results) ──
+results/**/macsyfinder.log
+results/**/macsyfinder.conf
+
+# ── MacSyFinder plain-text duplicates (all_systems.tsv is the structured version) ──
+results/**/all_systems.txt
+results/**/uncomplete_systems.txt
+
+# ── BLAST database binary files (re-created by makeblastdb) ──
+esx_analysis/blastp_results/*_db.*
+
+# ── Large binary / archive formats ──
+*.zip
+*.tar.gz
+*.gz

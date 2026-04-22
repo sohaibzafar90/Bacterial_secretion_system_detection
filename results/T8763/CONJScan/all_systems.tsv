@@ -1,0 +1,4 @@
+# macsyfinder 2.1.6  (using MacSyLib 1.0.4 )
+# models : CONJScan-2.1.0
+# /home/sohaib/miniconda3/envs/txsscan/bin/macsyfinder --db-type unordered --sequence-db fasta/T8763.faa -o results/T8763/CONJScan --models CONJScan all -w 8
+# No Likely Systems found

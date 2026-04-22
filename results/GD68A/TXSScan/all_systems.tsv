@@ -1,0 +1,4 @@
+# macsyfinder 2.1.6  (using MacSyLib 1.0.4 )
+# models : TXSScan-1.1.4
+# /home/sohaib/miniconda3/envs/txsscan/bin/macsyfinder --db-type unordered --sequence-db fasta/GD68A.faa -o results/GD68A/TXSScan --models TXSScan all -w 8
+# No Likely Systems found

@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+WP_005062633.1       -          WXG100               PF06013.19   3.3e-14   51.2   6.7   3.7e-14   51.0   6.7   1.0   1   0   0   1   1   1   1 MULTISPECIES: WXG100 family type VII secretion target [Mycobacteroides]
+WP_005055995.1       -          WXG100               PF06013.19   1.1e-13   49.6   3.1   1.2e-13   49.4   3.1   1.0   1   0   0   1   1   1   1 MULTISPECIES: WXG100 family type VII secretion target [Mycobacteroides]
+WP_005055998.1       -          WXG100               PF06013.19   3.9e-12   44.5   7.0   4.5e-12   44.4   7.0   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005071618.1       -          WXG100               PF06013.19     4e-11   41.3   1.1   5.2e-11   41.0   1.1   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005071617.1       -          WXG100               PF06013.19   1.6e-09   36.1   2.4     2e-09   35.9   2.4   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_062919304.1       -          WXG100               PF06013.19   4.4e-08   31.6   1.4   5.1e-08   31.4   1.4   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005074165.1       -          WXG100               PF06013.19   1.8e-07   29.6   0.7     2e-07   29.4   0.7   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      esx_analysis/hmm_profiles/PF06013.hmm
+# Target file:     fasta/FLAC054.faa
+# Option settings: hmmsearch --tblout esx_analysis/hmmer_results/FLAC054_PF06013.tbl --noali --cut_ga esx_analysis/hmm_profiles/PF06013.hmm fasta/FLAC054.faa 
+# Current dir:     /mnt/samsung_ssd/Pangenomics/02_MABC_TXSscan
+# Date:            Wed Apr 22 08:34:14 2026
+# [ok]

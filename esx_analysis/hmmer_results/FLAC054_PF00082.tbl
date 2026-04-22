@@ -1,0 +1,18 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+WP_005099962.1       -          Peptidase_S8         PF00082.28   3.1e-41  139.8   0.5   4.9e-41  139.1   0.5   1.3   1   0   0   1   1   1   1 S8 family peptidase [Mycobacteroides abscessus]
+WP_005085536.1       -          Peptidase_S8         PF00082.28     1e-38  131.5   6.5   1.6e-38  130.9   6.5   1.2   1   0   0   1   1   1   1 type VII secretion-associated serine protease mycosin [Mycobacteroides abscessus]
+WP_005055986.1       -          Peptidase_S8         PF00082.28   2.9e-36  123.5   0.2   4.3e-36  122.9   0.2   1.2   1   0   0   1   1   1   1 type VII secretion-associated serine protease mycosin [Mycobacteroides abscessus]
+WP_062919610.1       -          Peptidase_S8         PF00082.28   1.9e-32  110.9   8.3   3.1e-32  110.3   8.3   1.3   1   0   0   1   1   1   1 type VII secretion-associated serine protease mycosin [Mycobacteroides abscessus]
+WP_079767838.1       -          Peptidase_S8         PF00082.28   3.5e-32  110.1   6.0   6.4e-32  109.2   6.0   1.4   1   1   0   1   1   1   1 type VII secretion-associated serine protease mycosin [Mycobacteroides abscessus]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      esx_analysis/hmm_profiles/PF00082.hmm
+# Target file:     fasta/FLAC054.faa
+# Option settings: hmmsearch --tblout esx_analysis/hmmer_results/FLAC054_PF00082.tbl --noali --cut_ga esx_analysis/hmm_profiles/PF00082.hmm fasta/FLAC054.faa 
+# Current dir:     /mnt/samsung_ssd/Pangenomics/02_MABC_TXSscan
+# Date:            Wed Apr 22 08:34:14 2026
+# [ok]

@@ -1,0 +1,35 @@
+# macsyfinder 2.1.6  (using MacSyLib 1.0.4 )
+# models : CONJScan-2.1.0
+# /home/sohaib/miniconda3/envs/txsscan/bin/macsyfinder --db-type unordered --sequence-db fasta/50594.faa -o results/50594/CONJScan --models CONJScan all -w 8
+# Likely Systems found:
+
+# This replicon contains genetic materials needed for system CONJScan/Chromosome/dCONJ_typeT
+
+replicon	hit_id	gene_name	hit_pos	model_fqn	sys_id	sys_wholeness	hit_gene_ref	hit_status	hit_seq_len	hit_i_eval	hit_score	hit_profile_cov	hit_seq_cov	hit_begin_match	hit_end_match	used_in
+50594	WP_016341454.1	T4SS_MOBF	2685	CONJScan/Chromosome/dCONJ_typeT	50594_dCONJ_typeT_34	0.273	T4SS_MOBB	mandatory	966	4.8e-161	536.200	0.994	0.879	1	849	50594_MOB_1,50594_MOB_2,50594_dCONJ_typeT_33
+50594	WP_016343912.1	T4SS_MOBF	4383	CONJScan/Chromosome/dCONJ_typeT	50594_dCONJ_typeT_34	0.273	T4SS_MOBB	mandatory	968	7.8e-172	571.900	0.993	0.879	1	851	50594_MOB_1,50594_MOB_2,50594_dCONJ_typeT_33
+50594	WP_016341712.1	T4SS_T_virB11	2842	CONJScan/Chromosome/dCONJ_typeT	50594_dCONJ_typeT_34	0.273	T4SS_T_virB11	accessory	386	1.8e-46	156.800	0.848	0.754	62	352	50594_dCONJ_typeT_33
+50594	WP_079276902.1	T4SS_t4cp2	4934	CONJScan/Chromosome/dCONJ_typeT	50594_dCONJ_typeT_34	0.273	T4SS_virb4	accessory	487	8.2e-18	62.700	0.842	0.361	268	443	50594_MOB_1,50594_MOB_2,50594_dCONJ_typeT_33
+
+# This replicon contains genetic materials needed for system CONJScan/Plasmids/dCONJ_typeT
+
+replicon	hit_id	gene_name	hit_pos	model_fqn	sys_id	sys_wholeness	hit_gene_ref	hit_status	hit_seq_len	hit_i_eval	hit_score	hit_profile_cov	hit_seq_cov	hit_begin_match	hit_end_match	used_in
+50594	WP_016341454.1	T4SS_MOBF	2685	CONJScan/Plasmids/dCONJ_typeT	50594_dCONJ_typeT_33	0.273	T4SS_MOBB	mandatory	966	4.8e-161	536.200	0.994	0.879	1	849	50594_MOB_1,50594_MOB_2,50594_dCONJ_typeT_34
+50594	WP_016343912.1	T4SS_MOBF	4383	CONJScan/Plasmids/dCONJ_typeT	50594_dCONJ_typeT_33	0.273	T4SS_MOBB	mandatory	968	7.8e-172	571.900	0.993	0.879	1	851	50594_MOB_1,50594_MOB_2,50594_dCONJ_typeT_34
+50594	WP_016341712.1	T4SS_T_virB11	2842	CONJScan/Plasmids/dCONJ_typeT	50594_dCONJ_typeT_33	0.273	T4SS_T_virB11	accessory	386	1.8e-46	156.800	0.848	0.754	62	352	50594_dCONJ_typeT_34
+50594	WP_079276902.1	T4SS_t4cp2	4934	CONJScan/Plasmids/dCONJ_typeT	50594_dCONJ_typeT_33	0.273	T4SS_virb4	accessory	487	8.2e-18	62.700	0.842	0.361	268	443	50594_MOB_1,50594_MOB_2,50594_dCONJ_typeT_34
+
+# This replicon contains genetic materials needed for system CONJScan/Chromosome/MOB
+
+replicon	hit_id	gene_name	hit_pos	model_fqn	sys_id	sys_wholeness	hit_gene_ref	hit_status	hit_seq_len	hit_i_eval	hit_score	hit_profile_cov	hit_seq_cov	hit_begin_match	hit_end_match	used_in
+50594	WP_016341454.1	T4SS_MOBF	2685	CONJScan/Chromosome/MOB	50594_MOB_2	0.667	T4SS_MOBB	mandatory	966	4.8e-161	536.200	0.994	0.879	1	849	50594_MOB_1,50594_dCONJ_typeT_33,50594_dCONJ_typeT_34
+50594	WP_016343912.1	T4SS_MOBF	4383	CONJScan/Chromosome/MOB	50594_MOB_2	0.667	T4SS_MOBB	mandatory	968	7.8e-172	571.900	0.993	0.879	1	851	50594_MOB_1,50594_dCONJ_typeT_33,50594_dCONJ_typeT_34
+50594	WP_079276902.1	T4SS_t4cp2	4934	CONJScan/Chromosome/MOB	50594_MOB_2	0.667	T4SS_t4cp1	accessory	487	8.2e-18	62.700	0.842	0.361	268	443	50594_MOB_1,50594_dCONJ_typeT_33,50594_dCONJ_typeT_34
+
+# This replicon contains genetic materials needed for system CONJScan/Plasmids/MOB
+
+replicon	hit_id	gene_name	hit_pos	model_fqn	sys_id	sys_wholeness	hit_gene_ref	hit_status	hit_seq_len	hit_i_eval	hit_score	hit_profile_cov	hit_seq_cov	hit_begin_match	hit_end_match	used_in
+50594	WP_016341454.1	T4SS_MOBF	2685	CONJScan/Plasmids/MOB	50594_MOB_1	0.667	T4SS_MOBB	mandatory	966	4.8e-161	536.200	0.994	0.879	1	849	50594_MOB_2,50594_dCONJ_typeT_33,50594_dCONJ_typeT_34
+50594	WP_016343912.1	T4SS_MOBF	4383	CONJScan/Plasmids/MOB	50594_MOB_1	0.667	T4SS_MOBB	mandatory	968	7.8e-172	571.900	0.993	0.879	1	851	50594_MOB_2,50594_dCONJ_typeT_33,50594_dCONJ_typeT_34
+50594	WP_079276902.1	T4SS_t4cp2	4934	CONJScan/Plasmids/MOB	50594_MOB_1	0.667	T4SS_t4cp1	accessory	487	8.2e-18	62.700	0.842	0.361	268	443	50594_MOB_2,50594_dCONJ_typeT_33,50594_dCONJ_typeT_34
+

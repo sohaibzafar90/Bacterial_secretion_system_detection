@@ -1,0 +1,26 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+WP_005081762.1       -          WXG100               PF06013.19     1e-15   56.0   0.8   1.2e-15   55.8   0.8   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005062633.1       -          WXG100               PF06013.19   3.1e-14   51.2   6.7   3.5e-14   51.0   6.7   1.0   1   0   0   1   1   1   1 MULTISPECIES: WXG100 family type VII secretion target [Mycobacteroides]
+WP_005112827.1       -          WXG100               PF06013.19   6.3e-14   50.2   5.8   7.2e-14   50.0   5.8   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005055995.1       -          WXG100               PF06013.19     1e-13   49.6   3.1   1.2e-13   49.4   3.1   1.0   1   0   0   1   1   1   1 MULTISPECIES: WXG100 family type VII secretion target [Mycobacteroides]
+WP_005089472.1       -          WXG100               PF06013.19   6.3e-13   47.0   2.1   7.9e-13   46.7   2.1   1.2   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005114477.1       -          WXG100               PF06013.19   1.9e-12   45.5   5.2   2.1e-12   45.3   5.2   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005110837.1       -          WXG100               PF06013.19   2.3e-12   45.2   6.2   2.6e-12   45.0   6.2   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005055998.1       -          WXG100               PF06013.19   3.7e-12   44.5   7.0   4.2e-12   44.4   7.0   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005089474.1       -          WXG100               PF06013.19   1.5e-09   36.2   0.8   1.9e-09   35.9   0.8   1.0   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_021268871.1       -          WXG100               PF06013.19   4.5e-09   34.7   0.0   5.1e-09   34.5   0.0   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005084360.1       -          WXG100               PF06013.19   4.2e-08   31.5   0.6   4.9e-08   31.3   0.6   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005112695.1       -          WXG100               PF06013.19   6.9e-08   30.9   2.9   8.2e-08   30.6   2.9   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+WP_005110839.1       -          WXG100               PF06013.19   1.2e-07   30.1   0.6   1.5e-07   29.8   0.6   1.1   1   0   0   1   1   1   1 WXG100 family type VII secretion target [Mycobacteroides abscessus]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      esx_analysis/hmm_profiles/PF06013.hmm
+# Target file:     fasta/ATCC_19977.faa
+# Option settings: hmmsearch --tblout esx_analysis/hmmer_results/ATCC_19977_PF06013.tbl --noali --cut_ga esx_analysis/hmm_profiles/PF06013.hmm fasta/ATCC_19977.faa 
+# Current dir:     /mnt/samsung_ssd/Pangenomics/02_MABC_TXSscan
+# Date:            Wed Apr 22 08:34:14 2026
+# [ok]

@@ -1,0 +1,15 @@
+# macsyfinder 2.1.6  (using MacSyLib 1.0.4 )
+# models : CONJScan-2.1.0
+# /home/sohaib/miniconda3/envs/txsscan/bin/macsyfinder --db-type unordered --sequence-db fasta/ATCC_19977.faa -o results/ATCC_19977/CONJScan --models CONJScan all -w 8
+# Likely Systems found:
+
+# This replicon contains genetic materials needed for system CONJScan/Chromosome/MOB
+
+replicon	hit_id	gene_name	hit_pos	model_fqn	sys_id	sys_wholeness	hit_gene_ref	hit_status	hit_seq_len	hit_i_eval	hit_score	hit_profile_cov	hit_seq_cov	hit_begin_match	hit_end_match	used_in
+ATCC_19977	WP_012296243.1	T4SS_MOBF	4645	CONJScan/Chromosome/MOB	ATCC_19977_MOB_2	0.333	T4SS_MOBB	mandatory	1110	6.2e-183	608.600	0.993	0.732	1	813	ATCC_19977_MOB_1
+
+# This replicon contains genetic materials needed for system CONJScan/Plasmids/MOB
+
+replicon	hit_id	gene_name	hit_pos	model_fqn	sys_id	sys_wholeness	hit_gene_ref	hit_status	hit_seq_len	hit_i_eval	hit_score	hit_profile_cov	hit_seq_cov	hit_begin_match	hit_end_match	used_in
+ATCC_19977	WP_012296243.1	T4SS_MOBF	4645	CONJScan/Plasmids/MOB	ATCC_19977_MOB_1	0.333	T4SS_MOBB	mandatory	1110	6.2e-183	608.600	0.993	0.732	1	813	ATCC_19977_MOB_2
+
